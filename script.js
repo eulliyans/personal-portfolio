@@ -187,4 +187,55 @@
       });
     });
   }
+
+  // EULLIYAN Public AI Chat
+  const chatToggle = document.getElementById("eulliyan-chat-toggle");
+  const chatPanel = document.getElementById("eulliyan-chat-panel");
+  const chatClose = document.getElementById("eulliyan-chat-close");
+  const chatForm = document.getElementById("eulliyan-chat-form");
+  const chatInput = document.getElementById("eulliyan-chat-input");
+  const chatMessages = document.getElementById("eulliyan-chat-messages");
+  if (chatToggle && chatPanel && chatForm) {
+    chatToggle.addEventListener("click", () => {
+      chatPanel.hidden = false;
+    });
+    chatClose.addEventListener("click", () => {
+      chatPanel.hidden = true;
+    });
+    chatForm.addEventListener("submit", async event => {
+      event.preventDefault();
+      const message = chatInput.value.trim();
+      if (!message) return;
+      const addMessage = text => {
+        const p = document.createElement("p");
+        p.textContent = text;
+        chatMessages.appendChild(p);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      };
+      const sendButton = chatForm.querySelector("button");
+      sendButton.disabled = true;
+      addMessage("You: " + message);
+      chatInput.value = "";
+      try {
+        const response = await fetch(
+          "https://byajjrvolofvgewpwswk.supabase.co/functions/v1/eulliyan-public-chat",
+          {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ message })
+          }
+        );
+        const result = await response.json();
+        if (!response.ok) {
+          throw new Error(result.error || "Request failed");
+        }
+        addMessage("EULLIYAN AI: " + result.reply);
+      } catch (error) {
+        addMessage("Sorry, AI is temporarily unavailable. Please try again.");
+      } finally {
+        sendButton.disabled = false;
+        chatInput.focus();
+      }
+    });
+  }
 })();
