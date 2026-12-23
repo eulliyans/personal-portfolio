@@ -1208,3 +1208,81 @@ html[dir="rtl"] .connect-card .qr-area img {
     grid-template-columns: minmax(0, 1fr) 85px !important;
   }
 }
+
+/* EULLIYAN Public AI Chat */
+#eulliyan-chat {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 9999;
+  font-family: inherit;
+}
+#eulliyan-chat-toggle {
+  background: #08776d;
+  color: #fff;
+  border: 0;
+  border-radius: 30px;
+  padding: 13px 19px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 18px #0003;
+}
+#eulliyan-chat-panel {
+  width: min(340px, calc(100vw - 36px));
+  height: 420px;
+  margin-bottom: 12px;
+  background: #102b2a;
+  color: #fff;
+  border: 1px solid #08776d;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 28px #0004;
+}
+#eulliyan-chat-panel[hidden] {
+  display: none;
+}
+#eulliyan-chat .chat-header {
+  padding: 14px;
+  background: #08776d;
+  display: flex;
+  justify-content: space-between;
+}
+#eulliyan-chat-close {
+  background: none;
+  color: white;
+  border: 0;
+  font-size: 22px;
+  cursor: pointer;
+}
+#eulliyan-chat-messages {
+  flex: 1;
+  padding: 14px;
+  overflow-y: auto;
+  font-size: 14px;
+  line-height: 1.6;
+}
+#eulliyan-chat-form {
+  display: flex;
+  gap: 7px;
+  padding: 10px;
+  border-top: 1px solid #ffffff22;
+}
+#eulliyan-chat-input {
+  min-width: 0;
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ffffff44;
+  background: #fff;
+  color: #222;
+}
+#eulliyan-chat-form button {
+  background: #08776d;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 13px;
+  cursor: pointer;
+}
