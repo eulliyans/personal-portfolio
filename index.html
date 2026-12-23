@@ -168,5 +168,30 @@
 <script src="https://eulliyans.github.io/eulliyans-language-system/eulliyans-language.js"></script>
 <script src="languages/portfolio-dictionary.js"></script>
 <script src="script.js"></script>
+<!-- EULLIYAN Public AI Chat -->
+<div id="eulliyan-chat">
+  <button id="eulliyan-chat-toggle" type="button">
+    💬 Ask EULLIYAN
+  </button>
+  <div id="eulliyan-chat-panel" hidden>
+    <div class="chat-header">
+      <strong>EULLIYAN AI</strong>
+      <button id="eulliyan-chat-close" type="button">×</button>
+    </div>
+    <div id="eulliyan-chat-messages">
+      <p>Hello! Ask me about EULLIYAN, skills and projects.</p>
+    </div>
+    <form id="eulliyan-chat-form">
+      <input
+        id="eulliyan-chat-input"
+        type="text"
+        placeholder="Type your message..."
+        maxlength="1000"
+        required
+      >
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</div>
 </body>
 </html>
