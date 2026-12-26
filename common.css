@@ -1172,9 +1172,8 @@ body.reels-page {
 }
 
 
-
 /* ========================================
-   APPS & TOOLS PAGE
+   APPS & TOOLS PAGE — COMPACT DESIGN
 ======================================== */
 
 .apps-page-content {
@@ -1184,18 +1183,34 @@ body.reels-page {
   text-align: center;
 }
 
+.apps-page-content .page-heading {
+  margin-bottom: 5px;
+}
+
+.apps-page-content .page-heading h1 {
+  font-size: clamp(26px, 6vw, 40px);
+  margin: 6px 0;
+}
+
+.apps-page-content .page-heading p:last-child {
+  font-size: 13px;
+  line-height: 1.4;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
 .apps-page-content .apps-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-  margin: 22px auto 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+  margin: 12px auto 0;
 }
 
 .apps-page-content .app-card {
   background: #e8faff;
   border: 1px solid #b8e5ef;
-  border-radius: 10px;
-  padding: 13px;
+  border-radius: 8px;
+  padding: 8px 6px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1209,36 +1224,36 @@ body.reels-page {
 }
 
 .apps-page-content .app-icon {
-  width: 34px;
-  height: 34px;
+  width: 25px;
+  height: 25px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 9px;
+  border-radius: 6px;
   background: #c5eff7;
   color: #07566a;
   font-weight: 700;
-  font-size: 13px;
-  margin-bottom: 7px;
+  font-size: 10px;
+  margin-bottom: 4px;
 }
 
 .apps-page-content .app-card h2 {
   color: #07566a;
-  font-size: 16px;
-  margin: 0 0 5px;
+  font-size: 13px;
+  margin: 0 0 3px;
 }
 
 .apps-page-content .app-card p {
   color: #59666a;
-  font-size: 12px;
-  line-height: 1.45;
-  margin: 0 0 8px;
+  font-size: 10px;
+  line-height: 1.35;
+  margin: 0 0 5px;
   flex-grow: 1;
 }
 
 .apps-page-content .app-card a {
   color: #07566a;
-  font-size: 12px;
+  font-size: 10px;
   font-weight: 700;
   text-decoration: none;
   border-bottom: 1px solid #83d5e5;
@@ -1247,19 +1262,43 @@ body.reels-page {
 
 .apps-page-content .app-card span {
   color: #71858a;
-  font-size: 10px;
-  margin-top: 6px;
+  font-size: 8px;
+  margin-top: 4px;
 }
+
+/* MOBILE */
 
 @media (max-width: 600px) {
   .apps-page-content .apps-grid {
-    grid-template-columns: 1fr;
-    gap: 10px;
-    margin-top: 16px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    margin-top: 10px;
   }
 
   .apps-page-content .app-card {
-    padding: 11px;
+    padding: 7px 5px;
+  }
+
+  .apps-page-content .app-icon {
+    width: 23px;
+    height: 23px;
+    font-size: 10px;
+    margin-bottom: 4px;
+  }
+
+  .apps-page-content .app-card h2 {
+    font-size: 12px;
+  }
+
+  .apps-page-content .app-card p {
+    font-size: 9.5px;
+  }
+
+  .apps-page-content .app-card a {
+    font-size: 9.5px;
+  }
+
+  .apps-page-content .app-card span {
+    font-size: 8px;
   }
 }
-
