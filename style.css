@@ -73,13 +73,9 @@ a {
 .brand-mark {
   width: 42px;
   height: 42px;
-  border: 2px solid #6de2dd;
-  border-radius: 13px;
-  display: grid;
-  place-items: center;
-  font-size: 25px;
-  font-weight: 800;
-  color: #8af1eb;
+  display: block;
+  object-fit: contain;
+  flex: 0 0 auto;
 }
 
 .brand strong {
