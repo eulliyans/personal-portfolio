@@ -56,13 +56,13 @@
         "Live prayer times & Adhkar",
         "Restaurant Website with Online Ordering",
         "Food & Rewards Marketplace",
-        "Citizen Financial Transparency"
+        "Multilingual JavaScript Language Engine"
       ],
       projectLabels: [
         "PRAYER BOARD",
         "FAWAZ CAFETERIA",
         "BUFIA ZAMZAM",
-        "CIVIC PROJECT"
+        "LANGUAGE ENGINE"
       ]
     },
 
@@ -112,13 +112,13 @@
         "নামাজের সময় ও আজকার",
         "অনলাইন অর্ডারসহ রেস্টুরেন্ট ওয়েবসাইট",
         "খাবার ও রিওয়ার্ড মার্কেটপ্লেস",
-        "নাগরিক আর্থিক স্বচ্ছতা"
+        "বহুভাষিক JavaScript ভাষা ইঞ্জিন"
       ],
       projectLabels: [
         "নামাজ বোর্ড",
         "ফাওয়াজ ক্যাফেটেরিয়া",
         "বুফিয়া জমজম",
-        "সিভিক প্রজেক্ট"
+        "ভাষা ইঞ্জিন"
       ]
     },
 
@@ -168,13 +168,13 @@
         "مواقيت الصلاة والأذكار",
         "موقع مطعم مع الطلب عبر الإنترنت",
         "سوق الطعام والمكافآت",
-        "الشفافية المالية للمواطنين"
+        "محرك لغات JavaScript متعدد اللغات"
       ],
       projectLabels: [
         "لوحة الصلاة",
         "كافتيريا فواز",
         "بوفيه زمزم",
-        "مشروع مدني"
+        "محرك اللغات"
       ]
     },
 
@@ -224,13 +224,13 @@
         "नमाज़ के समय और अज़कार",
         "ऑनलाइन ऑर्डरिंग वाली रेस्टोरेंट वेबसाइट",
         "खाद्य और रिवॉर्ड मार्केटप्लेस",
-        "नागरिक वित्तीय पारदर्शिता"
+        "बहुभाषी JavaScript भाषा इंजन"
       ],
       projectLabels: [
         "नमाज़ बोर्ड",
         "फवाज़ कैफेटेरिया",
         "बुफिया ज़मज़म",
-        "नागरिक परियोजना"
+        "भाषा इंजन"
       ]
     },
 
@@ -280,13 +280,13 @@
         "نماز کے اوقات اور اذکار",
         "آن لائن آرڈرنگ کے ساتھ ریسٹورنٹ ویب سائٹ",
         "کھانے اور انعامات کا مارکیٹ پلیس",
-        "شہری مالی شفافیت"
+        "کثیر لسانی JavaScript لینگویج انجن"
       ],
       projectLabels: [
         "نماز بورڈ",
         "فواز کیفے ٹیریا",
         "بوفیہ زمزم",
-        "شہری منصوبہ"
+        "لینگویج انجن"
       ]
     },
 
@@ -336,13 +336,13 @@
         "Horaires de prière et Adhkar en direct",
         "Site de restaurant avec commande en ligne",
         "Marché de nourriture et de récompenses",
-        "Transparence financière citoyenne"
+        "Moteur de langues JavaScript multilingue"
       ],
       projectLabels: [
         "TABLEAU DE PRIÈRE",
         "FAWAZ CAFÉTÉRIA",
         "BUFIA ZAMZAM",
-        "PROJET CITOYEN"
+        "MOTEUR DE LANGUES"
       ]
     }
 
@@ -379,7 +379,7 @@
           ["PRAYER BOARD", "Digital Mosque Prayer Board"],
           ["FAWAZ CAFETERIA", "Restaurant Website & Online Ordering"],
           ["BUFIA ZAMZAM", "Food & Rewards Marketplace"],
-          ["ARTHIK SWACHCHHOTA", "Citizen Financial Transparency"]
+          ["EULLIYAN UNIVERSAL LANGUAGE SYSTEM", "Multilingual JavaScript Language Engine"]
         ]
       },
 
@@ -392,8 +392,8 @@
         fawazDesc: "A cafeteria website with food menus and online ordering features.",
         bufiaTitle: "BUFIA ZAMZAM",
         bufiaDesc: "A food and rewards marketplace connecting customers with offers.",
-        arthikTitle: "ARTHIK SWACHCHHOTA",
-        arthikDesc: "A citizen-focused platform for financial transparency.",
+        universalLangTitle: "EULLIYAN Universal Language System",
+        universalLangDesc: "Multilingual JavaScript Language Engine",
         visit: "Visit Website →"
       },
 
@@ -446,7 +446,7 @@
           ["প্রেয়ার বোর্ড", "ডিজিটাল মসজিদ নামাজ বোর্ড"],
           ["ফাওয়াজ ক্যাফেটেরিয়া", "রেস্টুরেন্ট ওয়েবসাইট ও অনলাইন অর্ডার"],
           ["বুফিয়া যমযম", "খাবার ও রিওয়ার্ড মার্কেটপ্লেস"],
-          ["আর্থিক স্বচ্ছতা", "নাগরিক আর্থিক স্বচ্ছতা ব্যবস্থা"]
+          ["ইউলিয়ান ইউনিভার্সাল ল্যাঙ্গুয়েজ সিস্টেম", "বহুভাষিক JavaScript ভাষা ইঞ্জিন"]
         ]
       },
 
@@ -459,8 +459,8 @@
         fawazDesc: "খাবারের মেনু ও অনলাইন অর্ডার সুবিধাসহ একটি ক্যাফেটেরিয়া ওয়েবসাইট।",
         bufiaTitle: "বুফিয়া যমযম",
         bufiaDesc: "খাবার ও পুরস্কারের অফার নিয়ে তৈরি একটি মার্কেটপ্লেস।",
-        arthikTitle: "আর্থিক স্বচ্ছতা",
-        arthikDesc: "আর্থিক স্বচ্ছতার জন্য নাগরিকদের উপযোগী একটি প্ল্যাটফর্ম।",
+        universalLangTitle: "ইউলিয়ান ইউনিভার্সাল ল্যাঙ্গুয়েজ সিস্টেম",
+        universalLangDesc: "বহুভাষিক JavaScript ভাষা ইঞ্জিন",
         visit: "ওয়েবসাইট দেখুন →"
       },
 
@@ -513,7 +513,7 @@
           ["لوحة الصلاة", "لوحة صلاة رقمية للمساجد"],
           ["فواز كافتيريا", "موقع مطعم وطلبات عبر الإنترنت"],
           ["بوفيا زمزم", "منصة الطعام والمكافآت"],
-          ["الشفافية المالية", "الشفافية المالية للمواطنين"]
+          ["نظام EULLIYAN العالمي للغات", "محرك لغات JavaScript متعدد اللغات"]
         ]
       },
 
@@ -526,8 +526,8 @@
         fawazDesc: "موقع كافتيريا يضم قوائم الطعام وخدمة الطلب عبر الإنترنت.",
         bufiaTitle: "بوفيا زمزم",
         bufiaDesc: "سوق للطعام والمكافآت يربط العملاء بالعروض.",
-        arthikTitle: "الشفافية المالية",
-        arthikDesc: "منصة موجهة للمواطنين لتعزيز الشفافية المالية.",
+        universalLangTitle: "نظام EULLIYAN العالمي للغات",
+        universalLangDesc: "محرك لغات JavaScript متعدد اللغات",
         visit: "زيارة الموقع ←"
       },
 
@@ -580,7 +580,7 @@
           ["प्रेयर बोर्ड", "डिजिटल मस्जिद नमाज़ बोर्ड"],
           ["फवाज़ कैफेटेरिया", "रेस्टोरेंट वेबसाइट और ऑनलाइन ऑर्डर"],
           ["बुफिया ज़मज़म", "फूड और रिवॉर्ड मार्केटप्लेस"],
-          ["आर्थिक पारदर्शिता", "नागरिक वित्तीय पारदर्शिता"]
+          ["EULLIYAN यूनिवर्सल लैंग्वेज सिस्टम", "बहुभाषी JavaScript भाषा इंजन"]
         ]
       },
 
@@ -593,8 +593,8 @@
         fawazDesc: "खाने के मेनू और ऑनलाइन ऑर्डर की सुविधा वाली कैफेटेरिया वेबसाइट।",
         bufiaTitle: "बुफिया ज़मज़म",
         bufiaDesc: "खाने और रिवॉर्ड ऑफ़र का एक मार्केटप्लेस।",
-        arthikTitle: "आर्थिक स्वच्छता",
-        arthikDesc: "वित्तीय पारदर्शिता के लिए नागरिक-केंद्रित प्लेटफ़ॉर्म।",
+        universalLangTitle: "EULLIYAN यूनिवर्सल लैंग्वेज सिस्टम",
+        universalLangDesc: "बहुभाषी JavaScript भाषा इंजन",
         visit: "वेबसाइट देखें →"
       },
 
@@ -647,7 +647,7 @@
           ["نماز بورڈ", "مسجد کے لیے ڈیجیٹل نماز بورڈ"],
           ["فواز کیفے ٹیریا", "ریستوران ویب سائٹ اور آن لائن آرڈر"],
           ["بوفیا زمزم", "کھانے اور انعامات کا پلیٹ فارم"],
-          ["مالی شفافیت", "شہری مالی شفافیت"]
+          ["EULLIYAN یونیورسل لینگویج سسٹم", "کثیر لسانی JavaScript لینگویج انجن"]
         ]
       },
 
@@ -660,8 +660,8 @@
         fawazDesc: "کھانے کے مینو اور آن لائن آرڈر کی سہولت والی ویب سائٹ۔",
         bufiaTitle: "بوفیا زمزم",
         bufiaDesc: "کھانے اور انعامات کی پیشکشوں کا ایک مارکیٹ پلیس۔",
-        arthikTitle: "مالی شفافیت",
-        arthikDesc: "مالی شفافیت کے لیے شہریوں پر مرکوز ایک پلیٹ فارم۔",
+        universalLangTitle: "EULLIYAN یونیورسل لینگویج سسٹم",
+        universalLangDesc: "کثیر لسانی JavaScript لینگویج انجن",
         visit: "ویب سائٹ دیکھیں ←"
       },
 
