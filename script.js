@@ -75,10 +75,10 @@
           )}</p>
 
           <a class="button button-outline"
-             href="project-card.html?project=${projectSlugs[i]}"
-             style="margin-bottom: 12px;">
-            Card
-          </a>
+   href="${safeURL(project.link)}"
+   style="margin-bottom: 12px;">
+  Card
+</a>
 
           <a class="button button-primary" href="${safeURL(project.link)}">
             ${escapeHTML(engine.t("viewProject", {}, lang))}&nbsp; →
