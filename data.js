@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
     { name: "Digital Mosque Prayer Board", description: "Live prayer times & Adhkar", symbol: "◈", link: "https://eulliyans.github.io/masjid-prayer-board/", label: "PRAYER BOARD" },
     { name: "Fawaz Cafeteria", description: "Restaurant Website with Online Ordering", symbol: "F", link: "https://eulliyans.github.io/Fawaz-Cafeteria/", label: "FAWAZ CAFETERIA" },
     { name: "Bufia Zamzam", description: "Food & Rewards Marketplace", symbol: "B", link: "https://eulliyans.github.io/Bufia-Zamzam/", label: "BUFIA ZAMZAM" },
-    { name: "Arthik Swachchhota", description: "Citizen Financial Transparency", symbol: "A", link: "https://arthikswachchhota.github.io/Artik-cwachchhota-/", label: "CIVIC PROJECT" }
+    { name: "EULLIYAN Universal Language System", description: "Multilingual JavaScript Language Engine", symbol: "L", link: "https://github.com/eulliyans/eulliyans-language-system", label: "LANGUAGE ENGINE" }
   ],
   socials: [
     { name: "Facebook", short: "f", url: "https://www.facebook.com/share/1JnxwTwMct/?mibextid=wwXIfr", className: "facebook" },
@@ -72,13 +72,13 @@ translations: {
       "Live prayer times & Adhkar",
       "Restaurant Website with Online Ordering",
       "Food & Rewards Marketplace",
-      "Citizen Financial Transparency"
+      "Multilingual JavaScript Language Engine"
     ],
     projectLabels: [
       "PRAYER BOARD",
       "FAWAZ CAFETERIA",
       "BUFIA ZAMZAM",
-      "CIVIC PROJECT"
+      "LANGUAGE ENGINE"
     ]
   },
 
@@ -128,13 +128,13 @@ translations: {
       "নামাজের সময় ও আজকার",
       "অনলাইন অর্ডারসহ রেস্টুরেন্ট ওয়েবসাইট",
       "খাবার ও রিওয়ার্ড মার্কেটপ্লেস",
-      "নাগরিক আর্থিক স্বচ্ছতা"
+      "বহুভাষিক JavaScript ভাষা ইঞ্জিন"
     ],
     projectLabels: [
       "নামাজ বোর্ড",
       "ফাওয়াজ ক্যাফেটেরিয়া",
       "বুফিয়া জমজম",
-      "সিভিক প্রজেক্ট"
+      "ভাষা ইঞ্জিন"
     ]
   },
 
@@ -184,13 +184,13 @@ translations: {
       "مواقيت الصلاة والأذكار",
       "موقع مطعم مع الطلب عبر الإنترنت",
       "سوق الطعام والمكافآت",
-      "الشفافية المالية للمواطنين"
+      "محرك لغات JavaScript متعدد اللغات"
     ],
     projectLabels: [
       "لوحة الصلاة",
       "كافتيريا فواز",
       "بوفيه زمزم",
-      "مشروع مدني"
+      "محرك اللغات"
         ]
   }
 }
