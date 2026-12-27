@@ -50,7 +50,7 @@
       "digital-mosque",
       "fawaz-cafeteria",
       "bufia-zamzam",
-      "arthik-swachchhota"
+      "universal-language-system"
     ];
 
     projectGrid.innerHTML = data.projects.map((project, i) => `
