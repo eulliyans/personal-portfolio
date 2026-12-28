@@ -1427,11 +1427,12 @@ body.reels-page {
 }
 .about-page .about-hero-image {
   width: 100%;
-  max-width: 220px;
-  aspect-ratio: 3/4;
+  max-width: 200px;
+  aspect-ratio: 1;
+  background: #000;
   margin: auto;
   overflow: hidden;
-  border-radius: 24px;
+  border-radius: 50%;
   border: 7px solid #fff;
   box-shadow: 0 12px 35px #0b3d2e20;
 }
@@ -1503,8 +1504,29 @@ body.reels-page {
   color: #52645d;
   line-height: 1.8;
 }
+.about-page .story-section .section-heading {
+  margin-bottom: 0;
+}
+/* My Journey / My Vision: two boxes, same style as project cards.
+   Title is the top half of each box, text is the bottom half. */
+.about-page .story-section h2 {
+  padding: 24px 24px 6px;
+  background: #e6f5f1;
+  border: 1px solid #c8e6dc;
+  border-bottom: none;
+  border-radius: 16px 16px 0 0;
+}
 .about-page .story-section p {
-  margin: 18px auto 30px;
+  margin: 0 auto 17px;
+  padding: 6px 24px 24px;
+  background: #e6f5f1;
+  border: 1px solid #c8e6dc;
+  border-top: none;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 9px 22px #0b3d2e12;
+}
+.about-page .story-section p:last-child {
+  margin-bottom: 0;
 }
 .about-page .about-cta {
   margin-top: 65px;
@@ -1567,7 +1589,7 @@ body.reels-page {
     text-align: center;
   }
   .about-page .about-hero-image {
-    max-width: 170px;
+    max-width: 160px;
     grid-row: 1;
   }
   .about-page .about-hero h1 {
@@ -1604,6 +1626,12 @@ body.reels-page {
   .about-page .service-card h3,
   .about-page .about-project-card h3 {
     font-size: 15px;
+  }
+  .about-page .story-section h2 {
+    padding: 17px 17px 6px;
+  }
+  .about-page .story-section p {
+    padding: 6px 17px 17px;
   }
   .about-page .about-cta {
     margin-top: 42px;
