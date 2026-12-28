@@ -1217,6 +1217,7 @@ body.reels-page {
    EULLIYAN'S — UNIFIED SHARED HEADER
 ======================================== */
 .site-header {
+  direction: ltr;
   width: 100%;
   min-height: 74px;
   padding: 0 max(20px, calc((100vw - 1180px) / 2));
@@ -1282,6 +1283,10 @@ body.reels-page {
 .site-header .languages {
   flex: 0 0 auto;
   margin-left: 0;
+}
+.site-header .language-menu {
+  right: 0;
+  left: auto;
 }
 .site-header .language-toggle {
   padding: 9px 13px;
