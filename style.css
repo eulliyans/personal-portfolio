@@ -74,8 +74,6 @@ a {
 .brand-mark {
   width: 42px;
   height: 42px;
-  border: 2px solid #6de2dd;
-  border-radius: 13px;
   display: grid;
   place-items: center;
   font-size: 25px;
