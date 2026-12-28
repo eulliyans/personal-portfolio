@@ -3,36 +3,139 @@
      1. ABOUT US PAGE
 ===================================== -->
 <template id="about-content">
-  <main>
-    <p class="eyebrow" data-i18n="aboutPage.eyebrow">ABOUT ME</p>
-
-    <h1 data-i18n="aboutPage.title">Who Is EULLIYAN?</h1>
-
-    <p class="intro" data-i18n="aboutPage.intro">
-      I’m EULLIYAN, a Web Developer and Digital Creator who believes in learning, creating, and building a better future through technology.
-    </p>
-
-    <section class="section">
-      <h2 data-i18n="aboutPage.journeyTitle">My Journey</h2>
-      <p data-i18n="aboutPage.journeyText">
-        I started with curiosity and a dream. Step by step, I learned web development and built my first website. That small beginning gave me the confidence to dream bigger.
-      </p>
+  <main class="about-main">
+    <!-- ABOUT HERO -->
+    <section class="about-hero">
+      <div class="about-hero-content">
+        <p class="eyebrow" data-i18n="aboutPage.eyebrow">
+          ABOUT ME
+        </p>
+        <h1 data-i18n="aboutPage.title">
+          Who Is EULLIYAN?
+        </h1>
+        <h2 data-i18n="aboutPage.role">
+          Web Developer | Digital Creator
+        </h2>
+        <p class="intro" data-i18n="aboutPage.intro">
+          I’m EULLIYAN, a Web Developer and Digital Creator
+          building useful digital experiences.
+        </p>
+      </div>
+      <div class="about-hero-image">
+        <img
+          src="eulliyans-character.jpeg"
+          alt="EULLIYAN Profile"
+          loading="lazy"
+        >
+      </div>
     </section>
-
-    <section class="section">
+    <!-- MY SKILLS -->
+    <section class="about-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutPage.skillsEyebrow">
+          WHAT I KNOW
+        </p>
+        <h2 data-i18n="aboutPage.skillsTitle">My Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><span>01</span><h3>HTML</h3></article>
+        <article class="skill-card"><span>02</span><h3>CSS</h3></article>
+        <article class="skill-card"><span>03</span><h3>JavaScript</h3></article>
+        <article class="skill-card"><span>04</span><h3>Supabase</h3></article>
+        <article class="skill-card"><span>05</span><h3>Excel</h3></article>
+        <article class="skill-card"><span>06</span><h3>Word</h3></article>
+      </div>
+    </section>
+    <!-- MY SERVICES -->
+    <section class="about-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutPage.servicesEyebrow">
+          WHAT I OFFER
+        </p>
+        <h2 data-i18n="aboutPage.servicesTitle">My Services</h2>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3 data-i18n="aboutPage.service1">Website Development</h3>
+        </article>
+        <article class="service-card">
+          <h3 data-i18n="aboutPage.service2">Website Customization</h3>
+        </article>
+        <article class="service-card">
+          <h3 data-i18n="aboutPage.service3">Website Maintenance</h3>
+        </article>
+        <article class="service-card">
+          <h3 data-i18n="aboutPage.service4">Bug Fixing</h3>
+        </article>
+      </div>
+    </section>
+    <!-- MY PROJECTS -->
+    <section class="about-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="aboutPage.projectsEyebrow">
+          WHAT I BUILD
+        </p>
+        <h2 data-i18n="aboutPage.projectsTitle">My Projects</h2>
+      </div>
+      <div class="about-projects-grid">
+        <article class="about-project-card">
+          <span>01</span>
+          <h3>Prayer Board</h3>
+        </article>
+        <article class="about-project-card">
+          <span>02</span>
+          <h3>Fawaz Cafeteria</h3>
+        </article>
+        <article class="about-project-card">
+          <span>03</span>
+          <h3>Bufia Zamzam</h3>
+        </article>
+        <article class="about-project-card">
+          <span>04</span>
+          <h3>EULLIYAN Universal Language System</h3>
+        </article>
+      </div>
+    </section>
+    <!-- MY STORY -->
+    <section class="about-section story-section">
+      <div class="section-heading">
+        <p class="eyebrow">MY STORY</p>
+        <h2 data-i18n="aboutPage.journeyTitle">My Journey</h2>
+      </div>
+      <p data-i18n="aboutPage.journeyText"></p>
       <h2 data-i18n="aboutPage.visionTitle">My Vision</h2>
-      <p data-i18n="aboutPage.visionText">
-        I’m still learning, growing, and creating. My goal is to turn ideas into meaningful digital experiences. With hard work and Allah’s blessings, InshaAllah, I’ll keep moving forward.
+      <p data-i18n="aboutPage.visionText"></p>
+    </section>
+    <!-- CTA -->
+    <section class="about-cta">
+      <h2 data-i18n="aboutPage.ctaTitle">
+        Let's Build Something Together
+      </h2>
+      <p data-i18n="aboutPage.ctaText">
+        Have a project in mind? Let's connect.
+      </p>
+      <div class="about-cta-links">
+        <a href="https://www.fiverr.com/eulliyans"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-i18n="aboutPage.fiverrButton">
+          Find Me on Fiverr
+        </a>
+        <a href="index.html"
+           data-i18n="aboutPage.portfolioButton">
+          Explore Portfolio
+        </a>
+      </div>
+    </section>
+    <!-- CLOSING -->
+    <section class="about-closing">
+      <p class="motto" data-i18n="aboutPage.motto">
+        Still Learning. Still Building. Still Dreaming.
+      </p>
+      <p class="tagline" data-i18n="aboutPage.tagline">
+        Build, Create, Preserve.
       </p>
     </section>
-
-    <p class="motto" data-i18n="aboutPage.motto">
-      Still Learning. Still Building. Still Dreaming.
-    </p>
-
-    <p class="tagline" data-i18n="aboutPage.tagline">
-      Build, Create, Preserve.
-    </p>
   </main>
 </template>
 
