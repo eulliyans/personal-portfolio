@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
     { name: "Digital Mosque Prayer Board", description: "Live prayer times & Adhkar", symbol: "◈", link: "https://eulliyans.github.io/masjid-prayer-board/", label: "PRAYER BOARD" },
     { name: "Fawaz Cafeteria", description: "Restaurant Website with Online Ordering", symbol: "F", link: "https://eulliyans.github.io/Fawaz-Cafeteria/", label: "FAWAZ CAFETERIA" },
     { name: "Bufia Zamzam", description: "Food & Rewards Marketplace", symbol: "B", link: "https://eulliyans.github.io/Bufia-Zamzam/", label: "BUFIA ZAMZAM" },
-    { name: "EULLIYAN Universal Language System", description: "Multilingual JavaScript Language Engine", symbol: "L", link: "https://eulliyans.github.io/eulliyans-language-system/demo.html", label: "LANGUAGE ENGINE" }
+    { name: "EULLIYAN Universal Language System", description: "Multilingual JavaScript Language Engine", symbol: "L", link: "https://eulliyans.github.io/eulliyans-language-system/language-system-websites.html", label: "LANGUAGE ENGINE" }
   ],
   socials: [
     { name: "Facebook", short: "f", url: "https://www.facebook.com/share/1JnxwTwMct/?mibextid=wwXIfr", className: "facebook" },
