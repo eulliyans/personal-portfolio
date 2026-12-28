@@ -374,7 +374,7 @@ if (menuToggle && mainNav) {
     engine.init({
       defaultLanguage: "en",
       fallbackLanguage: "en",
-      storageKey: "eulliyans_language",
+      storageKey: "eulliyans-language",
       directionMap: {
         en: "ltr",
         bn: "ltr",
