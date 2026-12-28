@@ -337,12 +337,27 @@
 ===================================== -->
 
 <template id="shared-header">
-  <header>
-    <a class="logo brand" href="index.html">
-      EULLIYAN’S
+  <header class="site-header">
+    <a class="brand" href="index.html"
+       aria-label="EULLIYAN’S home">
+      <img
+        class="brand-mark"
+        src="eulliyans-e-logo.png"
+        alt="EULLIYAN’S Official Logo"
+      >
+      <span>
+        <strong>EULLIYAN’S</strong>
+        <small>Build, Create, Preserve.</small>
+      </span>
     </a>
-
-    <nav class="main-nav">
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      type="button"
+      aria-label="Open navigation"
+      aria-expanded="false"
+    >☰</button>
+    <nav class="main-nav" id="mainNav">
       <a href="index.html" data-i18n="home">Home</a>
       <a href="about.html" data-i18n="about">About</a>
       <a href="projects.html" data-i18n="projects">Projects</a>
@@ -352,7 +367,6 @@
       <a href="qr.html" data-i18n="scanQR">Scan QR</a>
       <a href="apps.html" data-i18n="appsTools">Apps & Tools</a>
     </nav>
-
     <div class="languages language">
       <button
         type="button"
@@ -360,13 +374,9 @@
         class="language-toggle language-button"
         aria-expanded="false"
       >
-        <span id="currentLanguage">EN</span>⌄
+        ◎ <span id="currentLanguage">EN</span>⌄
       </button>
-
-      <div
-        class="language-menu"
-        id="languageMenu"
-      >
+      <div class="language-menu" id="languageMenu">
         <button type="button" data-language="en" data-lang="en">English</button>
         <button type="button" data-language="bn" data-lang="bn">বাংলা</button>
         <button type="button" data-language="ar" data-lang="ar">العربية</button>
