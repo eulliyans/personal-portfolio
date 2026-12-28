@@ -49,6 +49,7 @@ a {
 ======================================== */
 
 .site-header {
+  direction: ltr;
   height: 74px;
   padding: 0 max(26px, calc((100vw - 1180px) / 2));
   display: flex;
@@ -61,7 +62,6 @@ a {
   top: 0;
   z-index: 20;
   box-shadow: 0 3px 14px #003b3b30;
-  direction: ltr;
 }
 
 .brand {
@@ -72,16 +72,15 @@ a {
 }
 
 .brand-mark {
-  width: 46px;
-  height: 46px;
-  display: block;
-  object-fit: contain;
-  flex: 0 0 auto;
-  border: none;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  padding: 0;
+  width: 42px;
+  height: 42px;
+  border: 2px solid #6de2dd;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 800;
+  color: #8af1eb;
 }
 
 .brand strong {
@@ -770,22 +769,16 @@ a {
   }
 
   .brand-mark {
-    width: 42px;
-    height: 42px;
-  }
-
-  .brand {
-    gap: 8px;
+    width: 36px;
+    height: 36px;
   }
 
   .brand strong {
-    font-size: 13px;
-    letter-spacing: 0;
+    font-size: 17px;
   }
 
   .brand small {
-    font-size: 7px;
-    margin-top: 1px;
+    font-size: 9px;
   }
 
   .menu-toggle {
