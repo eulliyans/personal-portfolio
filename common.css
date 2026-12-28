@@ -1302,3 +1302,149 @@ body.reels-page {
     font-size: 8px;
   }
 }
+
+/* ========================================
+   EULLIYAN'S — UNIFIED SHARED HEADER
+======================================== */
+.site-header {
+  width: 100%;
+  min-height: 74px;
+  padding: 0 max(20px, calc((100vw - 1180px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  gap: 20px;
+  background: linear-gradient(100deg, #052f30, #005b59);
+  color: #fff;
+  border: none;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 14px #003b3b30;
+}
+.site-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: #fff;
+  font-size: inherit;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.site-header .brand-mark {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  flex: 0 0 auto;
+}
+.site-header .brand strong {
+  display: block;
+  font-size: 21px;
+}
+.site-header .brand small {
+  display: block;
+  font-size: 11px;
+  margin-top: 1px;
+  opacity: .85;
+}
+.site-header .main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: clamp(10px, 1.5vw, 22px);
+}
+.site-header .main-nav a {
+  padding: 27px 0 23px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+}
+.site-header .main-nav a:hover,
+.site-header .main-nav a.active {
+  color: #57e5df;
+  border-color: #57e5df;
+}
+.site-header .languages {
+  flex: 0 0 auto;
+  margin-left: 0;
+}
+.site-header .language-toggle {
+  padding: 9px 13px;
+  color: #fff;
+  background: transparent;
+  border: 1px solid #1ab8b4;
+  border-radius: 24px;
+  white-space: nowrap;
+}
+.site-header .menu-toggle {
+  display: none;
+  background: transparent;
+  border: 0;
+  color: #fff;
+  font-size: 27px;
+  cursor: pointer;
+}
+/* MOBILE HEADER */
+@media (max-width: 900px) {
+  .site-header {
+    min-height: 70px;
+    padding: 10px 14px;
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    gap: 12px;
+  }
+  .site-header .brand {
+    grid-column: 1;
+    justify-self: start;
+  }
+  .site-header .brand-mark {
+    width: 40px;
+    height: 40px;
+  }
+  .site-header .brand strong {
+    font-size: 17px;
+  }
+  .site-header .brand small {
+    font-size: 10px;
+  }
+  .site-header .menu-toggle {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .site-header .languages {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .site-header .language-toggle {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+  .site-header .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    padding: 12px 18px 18px;
+    background: #052f30;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    box-shadow: 0 8px 14px #003b3b30;
+  }
+  .site-header .main-nav.is-open {
+    display: flex;
+  }
+  .site-header .main-nav a {
+    padding: 12px 5px;
+    border-bottom: 1px solid #ffffff20;
+    font-size: 14px;
+  }
+}
