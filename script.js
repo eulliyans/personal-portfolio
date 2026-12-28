@@ -14,7 +14,7 @@
   const projectGrid = document.getElementById("projectGrid");
   const languageButton = document.querySelector(".language-button");
 
-  const languages = ["en", "bn", "ar", "hi", "ur", "fr"];
+  const languages = ["en", "bn", "ar", "hi", "ur"];
 
   const languageLabels = {
     en: "EN",
@@ -50,7 +50,7 @@
       "digital-mosque",
       "fawaz-cafeteria",
       "bufia-zamzam",
-      "universal-language-system"
+      "arthik-swachchhota"
     ];
 
     projectGrid.innerHTML = data.projects.map((project, i) => `
@@ -75,10 +75,10 @@
           )}</p>
 
           <a class="button button-outline"
-   href="${safeURL(project.link)}"
-   style="margin-bottom: 12px;">
-  Card
-</a>
+             href="project-card.html?project=${projectSlugs[i]}"
+             style="margin-bottom: 12px;">
+            Card
+          </a>
 
           <a class="button button-primary" href="${safeURL(project.link)}">
             ${escapeHTML(engine.t("viewProject", {}, lang))}&nbsp; →
