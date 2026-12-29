@@ -209,6 +209,7 @@
       const addMessage = text => {
         const p = document.createElement("p");
         p.textContent = text;
+        p.style.whiteSpace = "pre-line";
         chatMessages.appendChild(p);
         chatMessages.scrollTop = chatMessages.scrollHeight;
       };
