@@ -1,0 +1,557 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#063f3d">
+  <meta name="description" content="Hire Abdul Karim for responsive websites, landing pages, website updates and maintenance.">
+  <title>Hire Me | Abdul Karim — EULLIYAN'S</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .hire-hero {
+      padding: 75px 20px 65px;
+      text-align: center;
+      background: linear-gradient(135deg,#e9fbfa,#fff);
+    }
+    .hire-hero .eyebrow {
+      color: #087d7b;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+    .hire-hero h1 {
+      color: #063f3d;
+      font-size: clamp(36px,6vw,60px);
+      margin: 14px 0;
+    }
+    .hire-hero p {
+      max-width: 650px;
+      margin: 0 auto 22px;
+      line-height: 1.7;
+      color: #526b6c;
+    }
+    .hire-status {
+      display: inline-block;
+      color: #087d57;
+      background: #e2f8ec;
+      border-radius: 30px;
+      padding: 8px 15px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .hire-section {
+      padding: 55px 0;
+    }
+    .hire-heading {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .hire-heading h2 {
+      color: #063f3d;
+      font-size: clamp(25px,4vw,34px);
+      margin-bottom: 8px;
+    }
+    .hire-heading p {
+      color: #526b6c;
+    }
+    .hire-services {
+      display: grid;
+      grid-template-columns: repeat(4,minmax(0,1fr));
+      gap: 18px;
+    }
+    .hire-service {
+      padding: 24px 19px;
+      border: 1px solid #c9eeee;
+      border-radius: 17px;
+      box-shadow: 0 8px 24px rgba(5,75,75,.07);
+      background: white;
+    }
+    .hire-service .service-icon {
+      font-size: 27px;
+      margin-bottom: 12px;
+      color: #087d7b;
+    }
+    .hire-service h3 {
+      font-size: 17px;
+      color: #063f3d;
+      margin: 0 0 9px;
+    }
+    .hire-service p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #526b6c;
+      margin: 0;
+    }
+    .hire-form-wrap {
+      max-width: 760px;
+      margin: auto;
+      padding: 30px;
+      background: #f3fcfb;
+      border: 1px solid #c9eeee;
+      border-radius: 20px;
+    }
+    .hire-form {
+      display: grid;
+      gap: 16px;
+    }
+    .hire-form label {
+      display: block;
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 7px;
+      color: #063f3d;
+    }
+    .hire-form input,
+    .hire-form select,
+    .hire-form textarea {
+      width: 100%;
+      padding: 13px 14px;
+      border: 1px solid #b8dedd;
+      border-radius: 10px;
+      background: #fff;
+      font: inherit;
+      color: #092f31;
+      outline-color: #087d7b;
+    }
+    .hire-form textarea {
+      min-height: 125px;
+      resize: vertical;
+    }
+    .hire-contact {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+    .hire-contact a {
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-weight: 800;
+      border: 1px solid #087d7b;
+      color: #063f3d;
+    }
+    .hire-contact a:hover {
+      background: #e4f8f7;
+    }
+    .hire-note {
+      text-align: center;
+      color: #526b6c;
+      font-size: 13px;
+      line-height: 1.6;
+      margin-top: 18px;
+    }
+    @media(max-width:900px) {
+      .hire-services {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+      }
+    }
+    @media(max-width:600px) {
+      .hire-hero {
+        padding: 52px 18px;
+      }
+      .hire-section {
+        padding: 38px 0;
+      }
+      .hire-services {
+        gap: 12px;
+      }
+      .hire-service {
+        padding: 18px 14px;
+      }
+      .hire-service h3 {
+        font-size: 15px;
+      }
+      .hire-form-wrap {
+        padding: 20px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <img class="brand-mark" src="eulliyans-e-logo.png" alt="EULLIYAN'S Logo">
+    <span>
+      <strong>EULLIYAN’S</strong>
+      <small>Build, Create, Preserve.</small>
+    </span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle"
+    aria-label="Open navigation" aria-expanded="false">☰</button>
+
+  <nav class="main-nav" id="mainNav">
+    <a href="index.html" data-i18n="home">Home</a>
+    <a href="about.html" data-i18n="about">About</a>
+    <a href="projects.html" data-i18n="projects">Projects</a>
+    <a href="websites.html" data-i18n="websites">Websites</a>
+    <a href="videos.html" data-i18n="videos">Videos</a>
+    <a href="reels.html" data-i18n="reels">Reels</a>
+    <a href="qr.html">QR</a>
+    <a href="apps.html">Apps &amp; Tools</a>
+  </nav>
+
+  <button class="language-button" type="button" aria-label="Language selector">
+    ◎ <span>EN</span>⌄
+  </button>
+</header>
+
+<main>
+  <section class="hire-hero">
+    <div class="hire-status" data-i18n="availability">
+      ● Available for new projects
+    </div>
+    <p class="eyebrow">EULLIYAN'S FREELANCE SERVICES</p>
+    <h1 data-i18n="heroTitle">Let's Build Something Great</h1>
+    <p data-i18n="heroDesc">
+      I'm Abdul Karim, a web developer and digital creator.
+      Tell me about your project and let's turn your idea into reality.
+    </p>
+    <a href="#inquiry" class="button button-primary" data-i18n="start">
+      Start Your Project →
+    </a>
+  </section>
+
+  <section class="hire-section section-wrap">
+    <div class="hire-heading">
+      <h2 data-i18n="servicesTitle">Services I Offer</h2>
+      <p data-i18n="servicesDesc">Practical digital solutions for your business.</p>
+    </div>
+
+    <div class="hire-services">
+      <article class="hire-service">
+        <div class="service-icon">▣</div>
+        <h3 data-i18n="service1">Website Development</h3>
+        <p data-i18n="service1Desc">Responsive and modern websites for mobile and desktop.</p>
+      </article>
+
+      <article class="hire-service">
+        <div class="service-icon">⚒</div>
+        <h3 data-i18n="service2">Bug Fix &amp; Maintenance</h3>
+        <p data-i18n="service2Desc">Fix website issues and keep your website working smoothly.</p>
+      </article>
+
+      <article class="hire-service">
+        <div class="service-icon">▤</div>
+        <h3 data-i18n="service3">Landing Pages</h3>
+        <p data-i18n="service3Desc">Professional landing pages for products and businesses.</p>
+      </article>
+
+      <article class="hire-service">
+        <div class="service-icon">✎</div>
+        <h3 data-i18n="service4">Website Updates</h3>
+        <p data-i18n="service4Desc">Update content, sections, layout and website features.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="hire-section section-wrap" id="inquiry">
+    <div class="hire-heading">
+      <h2 data-i18n="formTitle">Tell Me About Your Project</h2>
+      <p data-i18n="formDesc">Share a few details so I can understand your requirements.</p>
+    </div>
+
+    <div class="hire-form-wrap">
+      <form class="hire-form" id="hireForm">
+        <div>
+          <label for="clientName" data-i18n="nameLabel">Your Name</label>
+          <input id="clientName" name="name" type="text"
+            placeholder="Enter your name" required maxlength="100">
+        </div>
+
+        <div>
+          <label for="clientEmail" data-i18n="emailLabel">Your Email</label>
+          <input id="clientEmail" name="email" type="email"
+            placeholder="Enter your email" required maxlength="150">
+        </div>
+
+        <div>
+          <label for="serviceType" data-i18n="serviceLabel">What do you need?</label>
+          <select id="serviceType" name="service" required>
+            <option value="" data-i18n="choose">Choose a service</option>
+            <option value="Website Development" data-i18n="option1">Website Development</option>
+            <option value="Bug Fix & Maintenance" data-i18n="option2">Bug Fix & Maintenance</option>
+            <option value="Landing Page" data-i18n="option3">Landing Page</option>
+            <option value="Website Updates" data-i18n="option4">Website Updates</option>
+            <option value="Other" data-i18n="option5">Other</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="projectDetails" data-i18n="detailsLabel">Project Details</label>
+          <textarea id="projectDetails" name="details"
+            placeholder="Describe your project..." required maxlength="3000"></textarea>
+        </div>
+
+        <button class="button button-primary" type="submit" data-i18n="send">
+          Send Inquiry via WhatsApp →
+        </button>
+      </form>
+
+      <div class="hire-contact">
+        <a href="mailto:abdulkarimopu02@gmail.com">
+          ✉ Email: abdulkarimopu02@gmail.com
+        </a>
+        <a href="https://wa.me/966538491649" target="_blank" rel="noopener">
+          WhatsApp
+        </a>
+      </div>
+
+      <p class="hire-note" data-i18n="note">
+        Your inquiry will be prepared in WhatsApp. Please press Send there.
+        Email contact is also available above.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="copyright">
+    © <span id="year"></span> EULLIYAN’S · Abdul Karim
+    <br>Build, Create, Preserve.
+  </div>
+</footer>
+
+<script src="https://eulliyans.github.io/eulliyans-language-system/eulliyans-language.js"></script>
+<script src="languages/portfolio-dictionary.js"></script>
+
+<script>
+(() => {
+  "use strict";
+
+  const engine = window.EULLIYANS_LANG;
+  const dictionary = window.PORTFOLIO_DICTIONARY;
+  const languages = ["en", "bn", "ar", "hi", "ur"];
+
+  const labels = {
+    en: "EN", bn: "বাংলা", ar: "العربية",
+    hi: "हिन्दी", ur: "اردو"
+  };
+
+  const translations = {
+    en: {
+      availability:"● Available for new projects",
+      heroTitle:"Let's Build Something Great",
+      heroDesc:"I'm Abdul Karim, a web developer and digital creator. Tell me about your project and let's turn your idea into reality.",
+      start:"Start Your Project →",
+      servicesTitle:"Services I Offer",
+      servicesDesc:"Practical digital solutions for your business.",
+      service1:"Website Development",
+      service1Desc:"Responsive and modern websites for mobile and desktop.",
+      service2:"Bug Fix & Maintenance",
+      service2Desc:"Fix website issues and keep your website working smoothly.",
+      service3:"Landing Pages",
+      service3Desc:"Professional landing pages for products and businesses.",
+      service4:"Website Updates",
+      service4Desc:"Update content, sections, layout and website features.",
+      formTitle:"Tell Me About Your Project",
+      formDesc:"Share a few details so I can understand your requirements.",
+      nameLabel:"Your Name", emailLabel:"Your Email",
+      serviceLabel:"What do you need?", choose:"Choose a service",
+      option1:"Website Development", option2:"Bug Fix & Maintenance",
+      option3:"Landing Page", option4:"Website Updates", option5:"Other",
+      detailsLabel:"Project Details", send:"Send Inquiry via WhatsApp →",
+      note:"Your inquiry will be prepared in WhatsApp. Please press Send there. Email contact is also available above."
+    },
+    bn: {
+      availability:"● নতুন প্রজেক্ট গ্রহণ করছি",
+      heroTitle:"চলুন সুন্দর কিছু তৈরি করি",
+      heroDesc:"আমি আব্দুল করিম, একজন ওয়েব ডেভেলপার ও ডিজিটাল ক্রিয়েটর। আপনার প্রজেক্ট সম্পর্কে জানান।",
+      start:"প্রজেক্ট শুরু করুন →",
+      servicesTitle:"আমার সার্ভিসসমূহ",
+      servicesDesc:"আপনার ব্যবসার জন্য কার্যকর ডিজিটাল সমাধান।",
+      service1:"ওয়েবসাইট ডেভেলপমেন্ট",
+      service1Desc:"মোবাইল ও ডেস্কটপের জন্য আধুনিক রেসপনসিভ ওয়েবসাইট।",
+      service2:"বাগ ফিক্স ও মেইনটেন্যান্স",
+      service2Desc:"ওয়েবসাইটের সমস্যা সমাধান ও নিয়মিত রক্ষণাবেক্ষণ।",
+      service3:"ল্যান্ডিং পেজ",
+      service3Desc:"ব্যবসা ও পণ্যের জন্য প্রফেশনাল ল্যান্ডিং পেজ।",
+      service4:"ওয়েবসাইট আপডেট",
+      service4Desc:"কনটেন্ট, সেকশন ও ফিচার আপডেট।",
+      formTitle:"আপনার প্রজেক্ট সম্পর্কে জানান",
+      formDesc:"আপনার প্রয়োজন বুঝতে কয়েকটি তথ্য দিন।",
+      nameLabel:"আপনার নাম", emailLabel:"আপনার ইমেইল",
+      serviceLabel:"কোন সার্ভিস প্রয়োজন?", choose:"সার্ভিস নির্বাচন করুন",
+      option1:"ওয়েবসাইট ডেভেলপমেন্ট", option2:"বাগ ফিক্স ও মেইনটেন্যান্স",
+      option3:"ল্যান্ডিং পেজ", option4:"ওয়েবসাইট আপডেট", option5:"অন্যান্য",
+      detailsLabel:"প্রজেক্টের বিবরণ", send:"WhatsApp-এ Inquiry পাঠান →",
+      note:"আপনার তথ্য WhatsApp-এ তৈরি হবে। সেখানে Send চাপুন। উপরে Email যোগাযোগও আছে।"
+    },
+    ar: {
+      availability:"● متاح لاستقبال مشاريع جديدة",
+      heroTitle:"لنبنِ شيئًا رائعًا معًا",
+      heroDesc:"أنا عبد الكريم، مطور ويب وصانع محتوى رقمي. أخبرني عن مشروعك.",
+      start:"ابدأ مشروعك ←",
+      servicesTitle:"الخدمات التي أقدمها",
+      servicesDesc:"حلول رقمية عملية لأعمالك.",
+      service1:"تطوير المواقع",
+      service1Desc:"مواقع حديثة ومتجاوبة للجوال والكمبيوتر.",
+      service2:"إصلاح الأخطاء والصيانة",
+      service2Desc:"إصلاح مشكلات الموقع والمحافظة على عمله.",
+      service3:"صفحات الهبوط",
+      service3Desc:"صفحات احترافية للمنتجات والأعمال.",
+      service4:"تحديث المواقع",
+      service4Desc:"تحديث المحتوى والأقسام والميزات.",
+      formTitle:"أخبرني عن مشروعك",
+      formDesc:"شارك بعض التفاصيل لفهم احتياجاتك.",
+      nameLabel:"اسمك", emailLabel:"بريدك الإلكتروني",
+      serviceLabel:"ما الخدمة التي تحتاجها؟", choose:"اختر خدمة",
+      option1:"تطوير المواقع", option2:"إصلاح الأخطاء والصيانة",
+      option3:"صفحة هبوط", option4:"تحديث الموقع", option5:"أخرى",
+      detailsLabel:"تفاصيل المشروع", send:"إرسال عبر واتساب ←",
+      note:"سيتم تجهيز رسالتك في واتساب. اضغط إرسال هناك. البريد الإلكتروني متاح أعلاه."
+    },
+    hi: {
+      availability:"● नए प्रोजेक्ट के लिए उपलब्ध",
+      heroTitle:"आइए कुछ शानदार बनाएं",
+      heroDesc:"मैं अब्दुल करीम हूं, एक वेब डेवलपर और डिजिटल क्रिएटर। अपने प्रोजेक्ट के बारे में बताएं।",
+      start:"अपना प्रोजेक्ट शुरू करें →",
+      servicesTitle:"मेरी सेवाएं",
+      servicesDesc:"आपके व्यवसाय के लिए उपयोगी डिजिटल समाधान।",
+      service1:"वेबसाइट डेवलपमेंट",
+      service1Desc:"मोबाइल और डेस्कटॉप के लिए आधुनिक वेबसाइट।",
+      service2:"बग फिक्स और मेंटेनेंस",
+      service2Desc:"वेबसाइट की समस्याओं को ठीक करना और रखरखाव।",
+      service3:"लैंडिंग पेज",
+      service3Desc:"व्यवसाय और उत्पादों के लिए पेशेवर पेज।",
+      service4:"वेबसाइट अपडेट",
+      service4Desc:"कंटेंट, सेक्शन और फीचर अपडेट।",
+      formTitle:"अपने प्रोजेक्ट के बारे में बताएं",
+      formDesc:"अपनी जरूरत समझाने के लिए कुछ जानकारी दें।",
+      nameLabel:"आपका नाम", emailLabel:"आपका ईमेल",
+      serviceLabel:"आपको क्या चाहिए?", choose:"सेवा चुनें",
+      option1:"वेबसाइट डेवलपमेंट", option2:"बग फिक्स और मेंटेनेंस",
+      option3:"लैंडिंग पेज", option4:"वेबसाइट अपडेट", option5:"अन्य",
+      detailsLabel:"प्रोजेक्ट विवरण", send:"WhatsApp से भेजें →",
+      note:"आपका संदेश WhatsApp में तैयार होगा। वहां Send दबाएं। ऊपर Email विकल्प भी है।"
+    },
+    ur: {
+      availability:"● نئے منصوبوں کے لیے دستیاب",
+      heroTitle:"آئیے کچھ بہترین بناتے ہیں",
+      heroDesc:"میں عبدالکریم ہوں، ویب ڈویلپر اور ڈیجیٹل کریئیٹر۔ اپنے منصوبے کے بارے میں بتائیں۔",
+      start:"اپنا منصوبہ شروع کریں ←",
+      servicesTitle:"میری خدمات",
+      servicesDesc:"آپ کے کاروبار کے لیے مفید ڈیجیٹل حل۔",
+      service1:"ویب سائٹ ڈیولپمنٹ",
+      service1Desc:"موبائل اور کمپیوٹر کے لیے جدید ویب سائٹس۔",
+      service2:"بگ فکس اور مینٹیننس",
+      service2Desc:"ویب سائٹ کے مسائل حل کرنا اور دیکھ بھال۔",
+      service3:"لینڈنگ پیجز",
+      service3Desc:"کاروبار اور مصنوعات کے لیے پروفیشنل صفحات۔",
+      service4:"ویب سائٹ اپ ڈیٹس",
+      service4Desc:"مواد، سیکشنز اور فیچرز کو اپ ڈیٹ کرنا۔",
+      formTitle:"اپنے منصوبے کے بارے میں بتائیں",
+      formDesc:"اپنی ضرورت سمجھانے کے لیے چند تفصیلات دیں۔",
+      nameLabel:"آپ کا نام", emailLabel:"آپ کا ای میل",
+      serviceLabel:"آپ کو کیا چاہیے؟", choose:"سروس منتخب کریں",
+      option1:"ویب سائٹ ڈیولپمنٹ", option2:"بگ فکس اور مینٹیننس",
+      option3:"لینڈنگ پیج", option4:"ویب سائٹ اپ ڈیٹ", option5:"دیگر",
+      detailsLabel:"منصوبے کی تفصیلات", send:"واٹس ایپ پر بھیجیں ←",
+      note:"آپ کا پیغام واٹس ایپ میں تیار ہوگا۔ وہاں Send دبائیں۔ اوپر ای میل بھی موجود ہے۔"
+    }
+  };
+
+  if (!engine || !dictionary) {
+    console.error("Language system is unavailable.");
+    return;
+  }
+
+  const languageButton = document.querySelector(".language-button");
+
+  languages.forEach(lang => {
+    engine.register(lang, {
+      ...(dictionary[lang] || {}),
+      ...translations[lang]
+    });
+  });
+
+  engine.init({
+    defaultLanguage:"en",
+    fallbackLanguage:"en",
+    storageKey:"eulliyans-language"
+  });
+
+  function updateLanguage(lang) {
+    const selected = translations[lang] ? lang : "en";
+    const rtl = selected === "ar" || selected === "ur";
+
+    document.documentElement.lang = selected;
+    document.documentElement.dir = rtl ? "rtl" : "ltr";
+
+    document.querySelectorAll("[data-i18n]").forEach(element => {
+      const key = element.dataset.i18n;
+      const value = translations[selected][key];
+
+      if (value) element.textContent = value;
+    });
+
+    if (languageButton) {
+      const label = languageButton.querySelector("span");
+      if (label) label.textContent = labels[selected];
+    }
+  }
+
+  updateLanguage(engine.getLanguage());
+
+  document.addEventListener("eulliyans:languageChanged", event => {
+    updateLanguage(event.detail.language);
+  });
+
+  if (languageButton) {
+    languageButton.addEventListener("click", () => {
+      const current = engine.getLanguage();
+      const index = languages.indexOf(current);
+      engine.setLanguage(languages[(index + 1) % languages.length]);
+    });
+  }
+
+  const menuToggle = document.getElementById("menuToggle");
+  const mainNav = document.getElementById("mainNav");
+
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener("click", () => {
+      const open = mainNav.classList.toggle("open");
+      menuToggle.textContent = open ? "×" : "☰";
+      menuToggle.setAttribute("aria-expanded", String(open));
+    });
+  }
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  document.getElementById("hireForm").addEventListener("submit", event => {
+    event.preventDefault();
+
+    const form = event.currentTarget;
+    const name = form.elements.name.value.trim();
+    const email = form.elements.email.value.trim();
+    const service = form.elements.service.value;
+    const details = form.elements.details.value.trim();
+
+    const message = [
+      "NEW PROJECT INQUIRY — EULLIYAN'S",
+      "",
+      "Name: " + name,
+      "Email: " + email,
+      "Service: " + service,
+      "",
+      "Project Details:",
+      details
+    ].join("\n");
+
+    const whatsappURL =
+      "https://wa.me/966538491649?text=" + encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>
