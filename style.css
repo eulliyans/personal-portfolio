@@ -1276,6 +1276,7 @@ html[dir="rtl"] .connect-card .qr-area img {
   border: 1px solid #ffffff44;
   background: #fff;
   color: #222;
+  font-size: 16px;
 }
 #eulliyan-chat-form button {
   background: #08776d;
