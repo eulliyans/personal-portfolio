@@ -46,22 +46,24 @@
   function renderProjects(lang) {
     if (!projectGrid) return;
 
-    const projectImages = [
-      "images/projects/prayer-board.jpg",
-      "images/projects/fawaz-cafeteria.jpg",
-      "images/projects/bufia-zamzam.jpg",
-      "images/projects/language-system.jpg"
+    const projectSlugs = [
+      "digital-mosque",
+      "fawaz-cafeteria",
+      "bufia-zamzam",
+      "arthik-swachchhota"
     ];
 
     projectGrid.innerHTML = data.projects.map((project, i) => `
       <article class="project-card">
 
         <a class="project-visual"
-           href="#"
-           data-project-image="${projectImages[i]}"
-           data-project-name="${escapeHTML(project.name)}"
-           aria-label="Show ${escapeHTML(project.name)} image">
-          <img src="${projectImages[i]}" alt="${escapeHTML(project.name)}" loading="lazy">
+           href="project-card.html?project=${projectSlugs[i]}"
+           aria-label="Open ${escapeHTML(project.name)} card">
+
+          <span>${escapeHTML(
+            engine.t("projectLabels." + i, {}, lang)
+          )}</span>
+
         </a>
 
         <div class="project-content">
@@ -72,6 +74,12 @@
             engine.t("projectDescriptions." + i, {}, lang)
           )}</p>
 
+          <a class="button button-outline"
+             href="project-card.html?project=${projectSlugs[i]}"
+             style="margin-bottom: 12px;">
+            Card
+          </a>
+
           <a class="button button-primary" href="${safeURL(project.link)}">
             ${escapeHTML(engine.t("viewProject", {}, lang))}&nbsp; →
           </a>
@@ -80,26 +88,6 @@
       </article>
     `).join("");
   }
-
-
-  document.addEventListener("click", event => {
-    const visual = event.target.closest("[data-project-image]");
-    if (!visual) return;
-    event.preventDefault();
-    let modal = document.getElementById("projectImageModal");
-    if (!modal) {
-      modal = document.createElement("div");
-      modal.id = "projectImageModal";
-      modal.className = "project-image-modal";
-      modal.innerHTML = '<button type="button" aria-label="Close">&times;</button><img alt="">';
-      document.body.appendChild(modal);
-      modal.addEventListener("click", () => modal.classList.remove("open"));
-    }
-    const img = modal.querySelector("img");
-    img.src = visual.dataset.projectImage;
-    img.alt = visual.dataset.projectName || "";
-    modal.classList.add("open");
-  });
 
   const socialMarkup = data.socials.map(item => `
     <a class="social-link ${escapeHTML(item.className)}"
