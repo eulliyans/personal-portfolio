@@ -57,8 +57,10 @@
       <article class="project-card">
 
         <a class="project-visual"
-           href="${safeURL(project.link)}"
-           aria-label="Open ${escapeHTML(project.name)}">
+           href="#"
+           data-project-image="${projectImages[i]}"
+           data-project-name="${escapeHTML(project.name)}"
+           aria-label="Show ${escapeHTML(project.name)} image">
           <img src="${projectImages[i]}" alt="${escapeHTML(project.name)}" loading="lazy">
         </a>
 
@@ -78,6 +80,26 @@
       </article>
     `).join("");
   }
+
+
+  document.addEventListener("click", event => {
+    const visual = event.target.closest("[data-project-image]");
+    if (!visual) return;
+    event.preventDefault();
+    let modal = document.getElementById("projectImageModal");
+    if (!modal) {
+      modal = document.createElement("div");
+      modal.id = "projectImageModal";
+      modal.className = "project-image-modal";
+      modal.innerHTML = '<button type="button" aria-label="Close">&times;</button><img alt="">';
+      document.body.appendChild(modal);
+      modal.addEventListener("click", () => modal.classList.remove("open"));
+    }
+    const img = modal.querySelector("img");
+    img.src = visual.dataset.projectImage;
+    img.alt = visual.dataset.projectName || "";
+    modal.classList.add("open");
+  });
 
   const socialMarkup = data.socials.map(item => `
     <a class="social-link ${escapeHTML(item.className)}"
