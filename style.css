@@ -1369,37 +1369,3 @@ html[dir="rtl"] .connect-card .qr-area img {
   .price-option strong { font-size: 18px; }
   .pricing-action .button { min-height: 42px; font-size: 12px; }
 }
-
-/* SERVICES - EXTRA COMPACT */
-.services-section { padding-top: 16px; padding-bottom: 18px; }
-.services-grid { gap: 10px; }
-.service-card { padding: 14px 12px; border-radius: 14px; }
-.service-icon { width: 40px; height: 40px; font-size: 18px; margin-bottom: 8px; }
-.service-card h3 { font-size: 15px; margin-bottom: 5px; }
-.service-card p { font-size: 12px; line-height: 1.45; margin-bottom: 7px; }
-.service-card > strong { font-size: 14px; }
-@media (max-width: 640px) {
-  .services-grid { gap: 8px; }
-  .service-card { padding: 12px 10px; }
-  .service-icon { width: 36px; height: 36px; font-size: 16px; margin-bottom: 6px; }
-  .service-card h3 { font-size: 14px; }
-  .service-card p { font-size: 11px; }
-  .service-card > strong { font-size: 13px; }
-}
-
-/* SERVICES - BOX SIZE ONLY SMALLER */
-.services-grid { max-width: 820px; margin: 0 auto; }
-.service-card { padding: 12px 10px; }
-@media (max-width: 640px) {
-  .services-grid { max-width: 340px; margin: 0 auto; }
-  .service-card { padding: 10px 8px; }
-}
-
-/* PROJECT CARD IMAGES */
-.project-visual img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
-
-/* PROJECT IMAGE MODAL */
-.project-image-modal { position: fixed; inset: 0; background: rgba(0,0,0,.88); display: none; align-items: center; justify-content: center; z-index: 9999; padding: 20px; }
-.project-image-modal.open { display: flex; }
-.project-image-modal img { max-width: 96vw; max-height: 88vh; border-radius: 14px; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
-.project-image-modal button { position: absolute; top: 16px; right: 20px; font-size: 36px; color: #fff; background: none; border: 0; cursor: pointer; }
