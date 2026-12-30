@@ -46,24 +46,20 @@
   function renderProjects(lang) {
     if (!projectGrid) return;
 
-    const projectSlugs = [
-      "digital-mosque",
-      "fawaz-cafeteria",
-      "bufia-zamzam",
-      "arthik-swachchhota"
+    const projectImages = [
+      "images/projects/prayer-board.jpg",
+      "images/projects/fawaz-cafeteria.jpg",
+      "images/projects/bufia-zamzam.jpg",
+      "images/projects/language-system.jpg"
     ];
 
     projectGrid.innerHTML = data.projects.map((project, i) => `
       <article class="project-card">
 
         <a class="project-visual"
-           href="project-card.html?project=${projectSlugs[i]}"
-           aria-label="Open ${escapeHTML(project.name)} card">
-
-          <span>${escapeHTML(
-            engine.t("projectLabels." + i, {}, lang)
-          )}</span>
-
+           href="${safeURL(project.link)}"
+           aria-label="Open ${escapeHTML(project.name)}">
+          <img src="${projectImages[i]}" alt="${escapeHTML(project.name)}" loading="lazy">
         </a>
 
         <div class="project-content">
@@ -73,12 +69,6 @@
           <p>${escapeHTML(
             engine.t("projectDescriptions." + i, {}, lang)
           )}</p>
-
-          <a class="button button-outline"
-             href="project-card.html?project=${projectSlugs[i]}"
-             style="margin-bottom: 12px;">
-            Card
-          </a>
 
           <a class="button button-primary" href="${safeURL(project.link)}">
             ${escapeHTML(engine.t("viewProject", {}, lang))}&nbsp; →
