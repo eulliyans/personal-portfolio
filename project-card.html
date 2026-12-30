@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Card | EULLIYAN'S</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: Arial, sans-serif; background: #063f3d; min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 20px 14px; }
+  a.back { align-self: flex-start; color: #fff; text-decoration: none; font-weight: bold; margin-bottom: 16px; }
+  h1 { color: #fff; font-size: 22px; margin-bottom: 14px; text-align: center; }
+  img { width: 100%; max-width: 1000px; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+  p.brand { color: #bff3ee; margin-top: 16px; font-size: 13px; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+<a class="back" href="index.html#projects">&larr; Back</a>
+<h1 id="title">Project Card</h1>
+<img id="cardImage" alt="Project card image">
+<p class="brand">EULLIYAN'S &middot; Build, Create, Preserve.</p>
+<script>
+  const cards = {
+    "digital-mosque": ["Digital Mosque Prayer Board", "images/projects/prayer-board.jpg"],
+    "fawaz-cafeteria": ["Fawaz Cafeteria", "images/projects/fawaz-cafeteria.jpg"],
+    "bufia-zamzam": ["Bufia Zamzam", "images/projects/bufia-zamzam.jpg"],
+    "arthik-swachchhota": ["EULLIYAN Universal Language System", "images/projects/language-system.jpg"],
+    "language-system": ["EULLIYAN Universal Language System", "images/projects/language-system.jpg"]
+  };
+  const slug = new URLSearchParams(location.search).get("project") || "digital-mosque";
+  const card = cards[slug] || cards["digital-mosque"];
+  document.getElementById("title").textContent = card[0];
+  const img = document.getElementById("cardImage");
+  img.src = card[1];
+  img.alt = card[0];
+  document.title = card[0] + " | EULLIYAN'S";
+</script>
+</body>
+</html>
