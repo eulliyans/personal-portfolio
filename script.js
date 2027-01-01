@@ -195,6 +195,7 @@
   const chatForm = document.getElementById("eulliyan-chat-form");
   const chatInput = document.getElementById("eulliyan-chat-input");
   const chatMessages = document.getElementById("eulliyan-chat-messages");
+  if (chatToggle && chatPanel && chatForm) {
       // Restore saved horizontal position
     const savedPosition = localStorage.getItem("eulliyan-chat-position");
 
