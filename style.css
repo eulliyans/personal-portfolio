@@ -1212,7 +1212,7 @@ html[dir="rtl"] .connect-card .qr-area img {
 #eulliyan-chat {
   position: fixed;
   right: 18px;
-  bottom: 18px;
+  bottom: 90px;
   z-index: 9999;
   font-family: inherit;
 }
@@ -1225,6 +1225,7 @@ html[dir="rtl"] .connect-card .qr-area img {
   font-weight: 700;
   cursor: pointer;
   box-shadow: 0 4px 18px #0003;
+  touch-action: none;
 }
 #eulliyan-chat-panel {
   width: min(340px, calc(100vw - 36px));
