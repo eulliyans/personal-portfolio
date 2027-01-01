@@ -77,7 +77,7 @@
           <a class="button button-outline"
              href="project-card.html?project=${projectSlugs[i]}"
              style="margin-bottom: 12px;">
-            Card
+            Quick View
           </a>
 
           <a class="button button-primary" href="${safeURL(project.link)}">
