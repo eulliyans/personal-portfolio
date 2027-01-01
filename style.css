@@ -1218,14 +1218,20 @@ html[dir="rtl"] .connect-card .qr-area img {
 }
 #eulliyan-chat-toggle {
   background: #08776d;
-  color: #fff;
   border: 0;
-  border-radius: 30px;
-  padding: 13px 19px;
-  font-weight: 700;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  padding: 8px;
   cursor: pointer;
   box-shadow: 0 4px 18px #0003;
   touch-action: none;
+}
+#eulliyan-chat-toggle img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 #eulliyan-chat-panel {
   width: min(340px, calc(100vw - 36px));
