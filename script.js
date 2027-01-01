@@ -195,8 +195,83 @@
   const chatForm = document.getElementById("eulliyan-chat-form");
   const chatInput = document.getElementById("eulliyan-chat-input");
   const chatMessages = document.getElementById("eulliyan-chat-messages");
-  if (chatToggle && chatPanel && chatForm) {
-    chatToggle.addEventListener("click", () => {
+      // Restore saved horizontal position
+    const savedPosition = localStorage.getItem("eulliyan-chat-position");
+
+    if (savedPosition !== null) {
+      const ratio = Math.min(1, Math.max(0, Number(savedPosition)));
+
+      requestAnimationFrame(() => {
+        const width = chatToggle.offsetWidth;
+        const left = ratio * window.innerWidth - width / 2;
+
+        chatToggle.parentElement.style.left =
+          Math.max(0, Math.min(left, window.innerWidth - width)) + "px";
+        chatToggle.parentElement.style.right = "auto";
+      });
+    }
+
+    // Horizontal drag
+    let startX = 0;
+    let startLeft = 0;
+    let isDragging = false;
+    let wasDragged = false;
+
+    chatToggle.addEventListener("pointerdown", event => {
+      startX = event.clientX;
+      startLeft = chatToggle.parentElement.getBoundingClientRect().left;
+      isDragging = true;
+      wasDragged = false;
+      chatToggle.setPointerCapture(event.pointerId);
+    });
+
+    chatToggle.addEventListener("pointermove", event => {
+      if (!isDragging) return;
+
+      const distance = event.clientX - startX;
+
+      if (Math.abs(distance) > 5) {
+        wasDragged = true;
+      }
+
+      if (!wasDragged) return;
+
+      const maxLeft =
+        window.innerWidth - chatToggle.parentElement.offsetWidth;
+
+      const newLeft = Math.max(
+        0,
+        Math.min(startLeft + distance, maxLeft)
+      );
+
+      chatToggle.parentElement.style.left = newLeft + "px";
+      chatToggle.parentElement.style.right = "auto";
+    });
+
+    chatToggle.addEventListener("pointerup", () => {
+      if (!isDragging) return;
+
+      isDragging = false;
+
+      if (wasDragged) {
+        const rect = chatToggle.getBoundingClientRect();
+        const centerRatio =
+          (rect.left + rect.width / 2) / window.innerWidth;
+
+        localStorage.setItem(
+          "eulliyan-chat-position",
+          String(centerRatio)
+        );
+      }
+    });
+
+    chatToggle.addEventListener("click", event => {
+      if (wasDragged) {
+        event.preventDefault();
+        wasDragged = false;
+        return;
+      }
+
       chatPanel.hidden = false;
     });
     chatClose.addEventListener("click", () => {
