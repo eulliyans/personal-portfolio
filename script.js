@@ -230,7 +230,7 @@
         if (!response.ok) {
           throw new Error(result.error || "Request failed");
         }
-        addMessage("EULLIYAN AI: " + result.reply);
+        addMessage(result.reply);
       } catch (error) {
         addMessage("Sorry, AI is temporarily unavailable. Please try again.");
       } finally {
