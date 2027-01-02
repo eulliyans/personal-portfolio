@@ -1227,7 +1227,7 @@ html[dir="rtl"] .connect-card .qr-area img {
   touch-action: none;
   display: flex;
   align-items: center;
-  gap: 3px;
+  gap: 2px;
 }
 #eulliyan-chat-toggle span {
   transform: translateY(3px);
